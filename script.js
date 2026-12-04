@@ -48,6 +48,7 @@ document.addEventListener("DOMContentLoaded", () => {
   initHeroInteractiveLogo();
   initHeroFannedCarousel();
   initFooterAccordions();
+  initSmoothFoldTransitions();
 });
 
 /**
@@ -935,35 +936,14 @@ function initSpherePanels() {
     });
   });
 
-  // Abrir e fechar Mais Informações sob demanda
-  const infoSection = document.getElementById("mais-informacoes");
-  function openInfo() {
-    if (!infoSection) return;
-    infoSection.style.display = "block";
-    setTimeout(() => {
-      infoSection.scrollIntoView({ behavior: "smooth", block: "start" });
-    }, 40);
-  }
-  function closeInfo() {
-    if (!infoSection) return;
-    infoSection.style.display = "none";
-  }
-
+  // Rolagem suave para as 3 dobras de Mais Informações
   document.querySelectorAll(".js-trigger-info, a[href='#mais-informacoes']").forEach(el => {
     el.addEventListener("click", (e) => {
       e.preventDefault();
-      openInfo();
+      const target = document.getElementById("diferenciais") || document.getElementById("mais-informacoes");
+      if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
     });
   });
-
-  document.querySelectorAll(".js-close-info").forEach(btn => {
-    btn.addEventListener("click", (e) => {
-      e.preventDefault();
-      closeInfo();
-    });
-  });
-
-  if (window.location.hash === "#mais-informacoes") openInfo();
 
   // Botões de fechar/ocultar
   document.querySelectorAll(".js-close-preco").forEach(btn => {
@@ -1326,4 +1306,33 @@ function initFooterAccordions() {
       panel.hidden = isExpanded;
     });
   });
+}
+
+// ==============================================================================
+// TRANSIÇÕES SUAVES ENTRE DOBRAS (INTERSECTION OBSERVER + MOTION)
+// ==============================================================================
+function initSmoothFoldTransitions() {
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const targets = document.querySelectorAll(".ed-dark-strip, .ed-problem-band, .ed-fold, .ed-footer");
+  if (!targets.length || !("IntersectionObserver" in window)) return;
+
+  targets.forEach((el) => {
+    el.style.opacity = "0";
+    el.style.transform = "translateY(18px)";
+    el.style.transition = "opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1), transform 0.65s cubic-bezier(0.16, 1, 0.3, 1)";
+  });
+
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        entry.target.style.opacity = "1";
+        entry.target.style.transform = "translateY(0)";
+        observer.unobserve(entry.target);
+      });
+    },
+    { threshold: 0.08, rootMargin: "0px 0px -40px 0px" }
+  );
+
+  targets.forEach((el) => observer.observe(el));
 }
