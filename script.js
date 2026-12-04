@@ -1228,7 +1228,31 @@ function initHeroFannedCarousel() {
   function goTo(newIndex) {
     activeIndex = ((newIndex % total) + total) % total;
     renderDeck(false);
+    resetAutoPlay();
   }
+
+  let autoPlayTimer = null;
+  function startAutoPlay() {
+    if (prefersReduced || autoPlayTimer) return;
+    autoPlayTimer = setInterval(() => {
+      if (document.hidden) return;
+      activeIndex = (activeIndex + 1) % total;
+      renderDeck(false);
+    }, 4000);
+  }
+  function stopAutoPlay() {
+    if (autoPlayTimer) {
+      clearInterval(autoPlayTimer);
+      autoPlayTimer = null;
+    }
+  }
+  function resetAutoPlay() {
+    stopAutoPlay();
+    startAutoPlay();
+  }
+
+  deck.addEventListener("mouseenter", stopAutoPlay);
+  deck.addEventListener("mouseleave", startAutoPlay);
 
   function runHeroEntrance() {
     if (prefersReduced || !motionLib || typeof motionLib.animate !== "function") return;
@@ -1281,6 +1305,7 @@ function initHeroFannedCarousel() {
   window.addEventListener("resize", () => renderDeck(false));
 
   renderDeck(true);
+  startAutoPlay();
 }
 
 // ==============================================================================
