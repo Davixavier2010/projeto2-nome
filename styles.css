@@ -8016,3 +8016,53 @@ body.dark-mode .top-bar {
     gap: 28px;
   }
 }
+
+/* ==========================================================================
+   AJUSTES MOBILE: ÍCONE WHATSAPP PRETO/BRANCO NO HEADER + CARDS COMPACTOS
+   ========================================================================== */
+.site-header .header-wa-icon {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .site-header .header-wa-icon {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    color: var(--ed-bg) !important;
+  }
+
+  .site-header .header-wa-icon svg {
+    display: block !important;
+    width: 18px;
+    height: 18px;
+    fill: currentColor;
+  }
+
+  .site-header .header-wa-text {
+    display: none !important;
+  }
+
+  .site-header .btn-whatsapp,
+  .site-header .btn-whatsapp-sm {
+    width: 38px;
+    height: 38px;
+    padding: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+  }
+
+  .site-header .mobile-toggle {
+    border: 1px solid var(--ed-line);
+    box-shadow: none;
+    border-radius: 10px;
+    background: var(--ed-surface);
+  }
+
+  .fanned-card {
+    width: 178px;
+    padding: 9px;
+  }
+}

@@ -1174,9 +1174,9 @@ function initHeroFannedCarousel() {
 
   function renderDeck(isInitial = false) {
     const isMobile = window.innerWidth <= 768;
-    const spreadX = isMobile ? 52 : 90;
-    const spreadY = isMobile ? 8 : 10;
-    const rotateStep = isMobile ? 8 : 10;
+    const spreadX = isMobile ? 36 : 90;
+    const spreadY = isMobile ? 10 : 10;
+    const rotateStep = isMobile ? 8.5 : 10;
 
     cards.forEach((card, idx) => {
       const offset = getOffset(idx);
@@ -1186,12 +1186,12 @@ function initHeroFannedCarousel() {
       const tx = offset * spreadX;
       const ty = absOffset * spreadY;
       const rot = offset * rotateStep;
-      const scale = isCenter ? 1 : Math.max(0.88, 1 - absOffset * 0.055);
+      const scale = isCenter ? 1 : (isMobile ? Math.max(0.84, 1 - absOffset * 0.08) : Math.max(0.88, 1 - absOffset * 0.055));
       const opacity = absOffset > 2 ? 0 : 1;
       const zIndex = 20 - absOffset * 3;
 
       card.style.zIndex = String(zIndex);
-      card.style.filter = isCenter ? "none" : `brightness(${Math.max(0.85, 1 - absOffset * 0.07)})`;
+      card.style.filter = "none";
       card.classList.toggle("is-center", isCenter);
       card.setAttribute("aria-hidden", absOffset > 2 ? "true" : "false");
 
