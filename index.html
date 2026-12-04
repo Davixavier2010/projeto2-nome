@@ -7,8 +7,8 @@
   <meta name="description" content="Criamos sites profissionais, rápidos e focados em atrair clientes para o seu comércio. Destaque-se no Google e venda pelo WhatsApp. Setup R$ 497.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=10.4">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=JetBrains+Mono:wght@500;600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=11.0">
   <link rel="icon" type="image/png" href="assets/images/favicon.png">
   <link rel="apple-touch-icon" href="assets/images/favicon.png">
   <script>
@@ -23,23 +23,6 @@
   </script>
 </head>
 <body class="dark-mode">
-
-  <!-- ================= ABERTURA DE ENTRADA (MÁXIMO 1.5s - LOGO ROLANDO COMO ESFERA) ================= -->
-  <div id="siteSplash" class="site-splash" role="status" aria-label="Abertura Rida">
-    <div class="splash-center">
-      <div class="splash-roll-track">
-        <div class="splash-sphere-wrap">
-          <img src="assets/images/logo-rida-transparent.png" alt="Logo Rida" class="splash-sphere-img">
-          <div class="splash-sphere-halo"></div>
-        </div>
-        <div class="splash-sphere-shadow"></div>
-      </div>
-      <div class="splash-brand-text">
-        <span class="splash-title">RIDA</span>
-        <span class="splash-subtitle">Sites Profissionais</span>
-      </div>
-    </div>
-  </div>
 
 
   <!-- ================= TOP ANNOUNCEMENT BANNER ================= -->
@@ -67,7 +50,7 @@
       <!-- Menu Desktop -->
       <nav class="main-nav" id="mainNav">
         <ul class="nav-list">
-          <li><a href="#portfolio" class="nav-link">Projetos</a></li>
+          <li><a href="#inicio" class="nav-link">Projetos</a></li>
           <li><a href="#preco" class="nav-link">Preços</a></li>
           <li><a href="#como-funciona" class="nav-link">Começando</a></li>
           <li><a href="#mais-informacoes" class="nav-link">Informações</a></li>
@@ -132,11 +115,6 @@
         </button>
 
         <a href="https://wa.me/5519999118617?text=Ol%C3%A1!%20Gostaria%20de%20um%20site%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener noreferrer" class="btn-whatsapp btn-whatsapp-sm js-whatsapp-link">
-          <span class="whatsapp-icon-circle">
-            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
-              <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766 0-3.18-2.587-5.771-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.299.144.347.491 1.2.534 1.287.043.087.072.188.014.303-.058.116-.087.188-.173.289l-.26.303c-.087.086-.177.18-.076.353.101.173.449.741.964 1.2.662.591 1.221.774 1.394.86.173.086.275.072.376-.044.101-.116.433-.506.549-.68.116-.173.231-.144.39-.086s1.011.477 1.184.564.289.13.332.202c.044.073.044.419-.1.824z"/>
-            </svg>
-          </span>
           <span>Falar no WhatsApp</span>
         </a>
 
@@ -151,321 +129,217 @@
   </header>
 
   <main id="mainContent">
-    <section class="hero-section hero-clean-showcase" id="inicio">
-      <div class="container hero-clean-container">
-        <!-- Coluna da Marca: Logo Interativa + Título Sora 400 -->
-        <div class="hero-brand-col">
-          <!-- Logo Interativa (Desktop: ao lado e maior; Mobile: embaixo da escrita) -->
-          <div class="hero-interactive-logo-wrap" id="heroInteractiveLogo" tabindex="0" role="button" aria-label="Rida Sites Profissionais">
-            <div class="hero-logo-spin-wrap">
-              <img src="assets/images/logo-rida-transparent.png" alt="Logo Rida" class="hero-rida-logo-img logo-light-ver">
-              <img src="assets/images/logo-rida-white.png" alt="Logo Rida" class="hero-rida-logo-img logo-dark-ver">
-            </div>
-            <div class="hero-logo-brand-reveal">
-              <span class="hero-brand-name">RIDA</span>
-              <span class="hero-brand-sub">Sites Profissionais</span>
-            </div>
+    <!-- ================= PRIMEIRA DOBRA (MODELO EDITORIAL + CARROSSEL INTERATIVO) ================= -->
+    <section class="hero-editorial" id="inicio" aria-label="Apresentação Rida Sites Profissionais">
+      <!-- Faixa Vertical Arquitetônica Central -->
+      <div class="hero-ribbon" aria-hidden="true"></div>
+
+      <div class="container hero-editorial-container">
+        <!-- Linha Superior de Coordenadas -->
+        <div class="hero-meta-row hero-meta-top">
+          <span class="hero-meta-item hero-meta-left">
+            <span class="meta-plus" aria-hidden="true">+</span>
+            <span>SITES PROFISSIONAIS</span>
+          </span>
+          <span class="hero-ribbon-badge">SETUP 2X R$ 248,50</span>
+          <span class="hero-meta-item hero-meta-right">
+            <span>WHATSAPP // 48H</span>
+            <span class="meta-plus" aria-hidden="true">+</span>
+          </span>
+        </div>
+
+        <!-- Tipografia Monumental com Eco Vazado -->
+        <div class="hero-wordmark-stage">
+          <div class="hero-wordmark-echo" aria-hidden="true">RIDA STUDIO</div>
+          <h1 class="hero-wordmark">
+            <span class="wordmark-left">RIDA</span><span class="wordmark-center">PRO</span><span class="wordmark-right">WEB</span>
+          </h1>
+        </div>
+
+        <!-- Régua Horizontal de Ancoragem e Controle do Carrossel -->
+        <div class="hero-meta-row hero-meta-divider">
+          <span class="hero-meta-item hero-meta-left">
+            <span class="meta-plus" aria-hidden="true">+</span>
+            <span>DAVI &amp; RICARDO</span>
+          </span>
+          <div class="hero-carousel-nav-inline">
+            <button type="button" class="hero-dial-arrow" id="heroCarouselPrev" aria-label="Projeto anterior no carrossel">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+            </button>
+            <span class="hero-carousel-label" id="heroCarouselCategory">FOTOGRAFIA AUTORAL</span>
+            <button type="button" class="hero-dial-arrow" id="heroCarouselNext" aria-label="Próximo projeto no carrossel">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+            </button>
+          </div>
+          <span class="hero-meta-item hero-meta-right">
+            <span>ED. 2026</span>
+            <span class="meta-plus" aria-hidden="true">+</span>
+          </span>
+        </div>
+
+        <!-- Palco do Carrossel em Leque + Anel Dial -->
+        <div class="hero-dial-stage" id="heroDialStage">
+          <div class="hero-dial-ring" id="heroDialRing" aria-hidden="true">
+            <span class="dial-pointer"></span>
           </div>
 
-          <!-- Texto Hero (Sora 400 + Subtítulo e Informações Básicas) -->
-          <div class="hero-clean-text-wrap">
-            <h1 class="hero-title-sora">
-              <span class="hero-line-block">Sites profissionais</span>
-              <span class="hero-line-block">com <span class="highlight-sora">clientes no WhatsApp.</span></span>
-            </h1>
+          <div class="hero-fanned-deck" id="heroFannedDeck" role="region" aria-roledescription="carousel" aria-label="Carrossel de projetos Rida">
+            <!-- Card 0 -->
+            <article class="fanned-card" data-index="0" data-category="PSICOLOGIA" data-title="Maria Luiza • Psicologia" data-url="https://maria-luiza-psicologia.vercel.app/">
+              <div class="fanned-card-head">
+                <span class="card-code">01 // PSICOLOGIA</span>
+                <span class="card-tag">ESSENCIAL</span>
+              </div>
+              <div class="fanned-card-media">
+                <img src="assets/images/gallery/site-psicologia.jpg" alt="Site Maria Luiza Psicologia" loading="eager">
+                <span class="media-pill">VER PROJETO</span>
+              </div>
+              <div class="fanned-card-foot">
+                <span class="card-client">Maria Luiza</span>
+                <span class="card-status"><span class="status-dot"></span>AO VIVO</span>
+              </div>
+            </article>
 
-            <!-- Parágrafo com informações básicas sem negrito -->
-            <p class="hero-clean-subtitle">
-              Tenha um site moderno com atendimento ágil, planos facilitados em 2x de R$ 248,50 e suporte direto no WhatsApp para vender todos os dias.
-            </p>
+            <!-- Card 1 -->
+            <article class="fanned-card" data-index="1" data-category="ESPORTES &amp; 3D" data-title="Rida Tênis • Loja 3D" data-url="https://rida-tenis.vercel.app/">
+              <div class="fanned-card-head">
+                <span class="card-code">02 // ESPORTES</span>
+                <span class="card-tag">PERSONALIZADO</span>
+              </div>
+              <div class="fanned-card-media">
+                <img src="assets/images/gallery/site-tenis.jpg" alt="Site Rida Tênis" loading="eager">
+                <span class="media-pill">VER PROJETO</span>
+              </div>
+              <div class="fanned-card-foot">
+                <span class="card-client">Rida Tênis</span>
+                <span class="card-status"><span class="status-dot"></span>AO VIVO</span>
+              </div>
+            </article>
 
-            <!-- Pílulas de Destaque no padrão do site -->
-            <div class="hero-clean-highlights">
-              <div class="hero-highlight-pill">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                  <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
-                </svg>
-                <span>Atendimento Ágil</span>
+            <!-- Card 2 -->
+            <article class="fanned-card" data-index="2" data-category="CONTOS &amp; EDITORIAL" data-title="Lótus • Contos Orientais" data-url="https://lotus-contos.vercel.app/">
+              <div class="fanned-card-head">
+                <span class="card-code">03 // EDITORIAL</span>
+                <span class="card-tag">PERSONALIZADO</span>
               </div>
-              <div class="hero-highlight-pill">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                  <rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect>
-                  <line x1="1" y1="10" x2="23" y2="10"></line>
-                </svg>
-                <span>2x de R$ 248,50</span>
+              <div class="fanned-card-media">
+                <img src="assets/images/gallery/site-lotus.png" alt="Site Lótus Contos Orientais" loading="eager">
+                <span class="media-pill">VER PROJETO</span>
               </div>
-              <div class="hero-highlight-pill highlight-wa">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                  <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766 0-3.18-2.587-5.771-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.299.144.347.491 1.2.534 1.287.043.087.072.188.014.303-.058.116-.087.188-.173.289l-.26.303c-.087.086-.177.18-.076.353.101.173.449.741.964 1.2.662.591 1.221.774 1.394.86.173.086.275.072.376-.044.101-.116.433-.506.549-.68.116-.173.231-.144.39-.086s1.011.477 1.184.564.289.13.332.202c.044.073.044.419-.1.824z"/>
-                </svg>
-                <span>Suporte WhatsApp</span>
+              <div class="fanned-card-foot">
+                <span class="card-client">Lótus Contos</span>
+                <span class="card-status"><span class="status-dot"></span>AO VIVO</span>
               </div>
-            </div>
+            </article>
+
+            <!-- Card 3 -->
+            <article class="fanned-card" data-index="3" data-category="CAFETERIA &amp; BISTRÔ" data-title="Le Petit Bleu • Bistrô" data-url="https://rida-cafeteria.vercel.app/">
+              <div class="fanned-card-head">
+                <span class="card-code">04 // BISTRÔ</span>
+                <span class="card-tag">PERSONALIZADO</span>
+              </div>
+              <div class="fanned-card-media">
+                <img src="assets/images/gallery/site-bistro.jpg" alt="Site Le Petit Bleu Café e Bistrô" loading="eager">
+                <span class="media-pill">VER PROJETO</span>
+              </div>
+              <div class="fanned-card-foot">
+                <span class="card-client">Le Petit Bleu</span>
+                <span class="card-status"><span class="status-dot"></span>AO VIVO</span>
+              </div>
+            </article>
+
+            <!-- Card 4 -->
+            <article class="fanned-card" data-index="4" data-category="FOTOGRAFIA AUTORAL" data-title="Daniel Dias • Fotografia" data-url="https://fotografo-rida.vercel.app/">
+              <div class="fanned-card-head">
+                <span class="card-code">05 // RETRATO</span>
+                <span class="card-tag">ESSENCIAL</span>
+              </div>
+              <div class="fanned-card-media">
+                <img src="assets/images/gallery/site-fotografo.png" alt="Site Daniel Dias Fotografia" loading="eager">
+                <span class="media-pill">VER PROJETO</span>
+              </div>
+              <div class="fanned-card-foot">
+                <span class="card-client">Daniel Dias</span>
+                <span class="card-status"><span class="status-dot"></span>AO VIVO</span>
+              </div>
+            </article>
           </div>
         </div>
 
-        <!-- Coluna do Celular: Mockup Simplificado (Garante presença e altura na primeira dobra) -->
-        <div class="hero-phone-col">
-          <div class="hero-phone-device">
-            <img src="assets/images/mockup-hero-clean.svg" alt="Demonstração de Site Profissional no Celular" class="hero-phone-img" loading="eager">
+        <!-- Proposta de Valor + Ação Direta (Persuade Mode) -->
+        <div class="hero-persuade-footer">
+          <p class="hero-persuade-copy">
+            Sites rápidos e sob medida para o seu negócio fechar clientes direto no WhatsApp — a partir de <strong>2x de R$ 248,50</strong>.
+          </p>
+          <div class="hero-persuade-actions">
+            <div class="hero-actions-top-row">
+              <a href="https://wa.me/5519999118617?text=Ol%C3%A1!%20Quero%20um%20site%20profissional%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener noreferrer" class="btn-hero-primary js-whatsapp-link">
+                <span>Criar meu site no WhatsApp</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </a>
+              <button type="button" class="btn-hero-secondary js-open-mathias-gallery desktop-only-inline" id="heroOpen3DGalleryBtn">
+                <span>Galeria 3D</span>
+              </button>
+            </div>
+            <div class="hero-actions-bottom-row">
+              <a href="#preco" class="btn-hero-secondary js-trigger-preco">
+                <span>Ver planos e preços</span>
+              </a>
+              <a href="#mais-informacoes" class="btn-hero-secondary">
+                <span>Mais informações</span>
+              </a>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-<section class="section portfolio-section" id="portfolio">
+            <!-- Card 5 removido/substituído: seção portfolio removida conforme solicitado -->
+
+<section class="section pricing-section sphere-panel ed-pricing-section" id="preco" style="display: none;">
       <div class="container">
-        <div class="section-header text-center">
-          <span class="section-tag">Vitrine de Projetos</span>
-          <h2 class="section-title">Projetos</h2>
-          <p class="section-description">
-            Modelos de alta conversão para empresas e comércios locais.
-          </p>
-        </div>
-
-        <!-- Botão Destaque: Galeria 3D (VISÍVEL APENAS NO COMPUTADOR / DESKTOP) -->
-        <div class="portfolio-mathias-banner desktop-only-feature">
-          <button type="button" class="btn-mathias-open js-open-mathias-gallery" id="btnOpenMathiasGallery" aria-label="Abrir galeria interativa 3D de projetos">
-            <div class="mathias-btn-glow"></div>
-            <div class="mathias-btn-icon-wrap">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
-                <line x1="8" y1="21" x2="16" y2="21"></line>
-                <line x1="12" y1="17" x2="12" y2="21"></line>
-              </svg>
-            </div>
-            <div class="mathias-btn-content">
-              <span class="mathias-btn-badge">EXPERIÊNCIA 3D</span>
-              <span class="mathias-btn-title">Ver Projetos</span>
-              <span class="mathias-btn-sub">Galeria curva interativa com 11 modelos reais</span>
-            </div>
-            <div class="mathias-btn-arrow">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M5 12h14"></path>
-                <path d="M12 5l7 7-7 7"></path>
-              </svg>
-            </div>
-          </button>
-        </div>
-
-        <!-- Vitrine de Esferas 3D Flutuantes (Direcionam para Preço, Como Funciona e Contato) -->
-        <div class="orbs-showcase" aria-label="Vitrine de Esferas Interativas">
-          <!-- Bola 1: Área de Preço (Azul Claro) -->
-          <a href="#preco" class="orb-item js-trigger-preco" title="Abrir Área de Preço e Planos">
-            <div class="orb-sphere orb-sphere-azul-claro">
-              <div class="orb-glass-gloss"></div>
-            </div>
-            <span class="orb-label">Preços</span>
-          </a>
-
-          <!-- Bola 2: Como Funciona (Azul Violeta) -->
-          <a href="#como-funciona" class="orb-item js-trigger-como-funciona" title="Abrir Passo a Passo de Como Funciona">
-            <div class="orb-sphere orb-sphere-azul-violeta orb-sphere-featured">
-              <div class="orb-glass-gloss"></div>
-            </div>
-            <span class="orb-label">Começando</span>
-          </a>
-
-          <!-- Bola 3: Contato (Violeta) -->
-          <a href="#contato" class="orb-item js-trigger-contato" title="Ir para Contato e WhatsApp">
-            <div class="orb-sphere orb-sphere-violeta">
-              <div class="orb-glass-gloss"></div>
-            </div>
-            <span class="orb-label">Contato</span>
-          </a>
-        </div>
-
-        <!-- ÁREA DE CARDS VISÍVEL APENAS NO CELULAR (MOBILE-ONLY SHOWCASE) -->
-        <!-- Vitrine Mobile: Cards de Demonstração em Alta Definição -->
-        <div class="mobile-only-showcase">
-          <div class="portfolio-grid">
-            
-            <!-- Modelo 01: Plano Essencial (Daniel Dias • Fotografia Autoral) -->
-            <article class="portfolio-card" id="modelo-essencial">
-              <div class="portfolio-mockup-wrapper">
-                <div class="card-orb-badge badge-essencial">
-                  <div class="mini-sphere sphere-blue"></div>
-                  <span>Plano Essencial</span>
-                </div>
-                <div class="phone-device-frame">
-                  <img src="assets/images/mockup-fotografo.png" alt="Site Daniel Dias Fotografia - Exemplo Plano Essencial" class="phone-device-screen">
-                </div>
-                <button class="btn-preview-zoom js-zoom-trigger" data-target="assets/images/mockup-fotografo.png" data-title="Daniel Dias • Fotografia Autoral (Exemplo do Plano Essencial)" aria-label="Ampliar Modelo Fotografia Autoral">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <circle cx="11" cy="11" r="8"></circle>
-                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-                    <line x1="11" y1="8" x2="11" y2="14"></line>
-                    <line x1="8" y1="11" x2="14" y2="11"></line>
-                  </svg>
-                  <span>Ver em Tela Cheia</span>
-                </button>
-              </div>
-              <div class="portfolio-info">
-                <div class="portfolio-plan-pill plan-pill-essencial">
-                  <span class="plan-pill-title">Plano Essencial</span>
-                  <span class="plan-pill-price">Setup R$ 497 (ou 2x R$ 248,50) • R$ 47/mês</span>
-                </div>
-                <div class="portfolio-niche">Fotografia Autoral, Retratos &amp; Ensaios</div>
-                <h3 class="portfolio-item-title">Daniel Dias • Fotografia Autoral</h3>
-                <p class="portfolio-item-focus">
-                  <strong>Modelo do Plano Essencial:</strong> Estrutura autoral, direta e de alta conversão, com catálogo visual de trabalhos, formatos de ensaio e agendamento direto no WhatsApp.
-                </p>
-                <div class="portfolio-features">
-                  <span>✓ Apresentação Autoral de Ensaios &amp; Retratos</span>
-                  <span>✓ Catálogo Visual de Trabalhos Recentes</span>
-                  <span>✓ Formatos de Ensaio &amp; Condições Claras</span>
-                  <span>✓ Botão Direto para Orçamento no WhatsApp</span>
-                  <span>✓ Hospedagem Rápida, SSL &amp; Suporte Contínuo</span>
-                </div>
-                <a href="https://fotografo-rida.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-view-live">
-                  <span>Visitar Site ao Vivo</span>
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-                    <polyline points="15 3 21 3 21 9"></polyline>
-                    <line x1="10" y1="14" x2="21" y2="3"></line>
-                  </svg>
-                </a>
-              </div>
-            </article>
-
-            <!-- Modelo 02: Plano Personalizado • Destaque (Le Petit Bleu • Café & Bistrô Francês) -->
-            <article class="portfolio-card featured-project" id="modelo-personalizado">
-              <div class="portfolio-mockup-wrapper">
-                <div class="card-orb-badge badge-destaque">
-                  <div class="mini-sphere sphere-gold"></div>
-                  <span>Plano Personalizado • Destaque</span>
-                </div>
-                <div class="phone-device-frame">
-                  <img src="assets/images/mockup-cafeteria.png" alt="Site Le Petit Bleu Café &amp; Bistrô - Exemplo Plano Personalizado" class="phone-device-screen">
-                </div>
-                <button class="btn-preview-zoom js-zoom-trigger" data-target="assets/images/mockup-cafeteria.png" data-title="Le Petit Bleu • Café &amp; Bistrô (Exemplo do Plano Personalizado)" aria-label="Ampliar Modelo Café &amp; Bistrô">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <circle cx="11" cy="11" r="8"></circle>
-                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-                    <line x1="11" y1="8" x2="11" y2="14"></line>
-                    <line x1="8" y1="11" x2="14" y2="11"></line>
-                  </svg>
-                  <span>Ver em Tela Cheia</span>
-                </button>
-              </div>
-              <div class="portfolio-info">
-                <div class="portfolio-plan-pill plan-pill-personalizado">
-                  <span class="plan-pill-title">Plano Personalizado</span>
-                  <span class="plan-pill-price">Setup R$ 797 (ou 2x R$ 398,50) • R$ 77/mês</span>
-                </div>
-                <div class="portfolio-niche">Cafeteria, Bistrô &amp; Gastronomia Artesanal</div>
-                <h3 class="portfolio-item-title">Le Petit Bleu • Café &amp; Bistrô</h3>
-                <p class="portfolio-item-focus">
-                  <strong>Modelo do Plano Personalizado:</strong> Apresentação gastronômica sofisticada com cardápio digital completo, brunch autoral, reserva de mesas e atmosfera francesa sob medida.
-                </p>
-                <div class="portfolio-features">
-                  <span>✓ Cardápio Digital Completo de Especialidades</span>
-                  <span>✓ Design Editorial Elegante &amp; Exclusivo</span>
-                  <span>✓ Galeria de Ambientes e Pratos em Alta Resolução</span>
-                  <span>✓ Botão Direto para Reservas no WhatsApp</span>
-                  <span>✓ Localização e Horários de Atendimento Integrados</span>
-                </div>
-                <a href="https://rida-cafeteria.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-view-live">
-                  <span>Visitar Site ao Vivo</span>
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-                    <polyline points="15 3 21 3 21 9"></polyline>
-                    <line x1="10" y1="14" x2="21" y2="3"></line>
-                  </svg>
-                </a>
-              </div>
-            </article>
-
+        <div class="ed-pricing-topbar">
+          <div class="ed-pricing-heading-group">
+            <h2 class="ed-pricing-title">Investimento claro, sem taxas escondidas</h2>
+            <p class="ed-pricing-sub">Escolha o plano ideal para o momento da sua empresa — pagamento facilitado em 2x (50% na entrada e 50% na entrega).</p>
           </div>
-
-          <!-- Nota abaixo das imagens no celular -->
-          <div class="portfolio-note-box">
-            <div class="note-icon">
-              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
-              </svg>
-            </div>
-            <div class="note-content">
-              <p class="note-quote">
-                "Seu negócio é de outro ramo? Sem problemas! Nós personalizamos 100% para a sua marca."
-              </p>
-              <div class="niche-tags">
-                <span>Petshops</span>
-                <span>Academias</span>
-                <span>Padarias</span>
-                <span>Salões de Beleza</span>
-                <span>Clínicas</span>
-                <span>Comércios em Geral</span>
-              </div>
-            </div>
-          </div>
+          <button type="button" class="btn-hide-sphere-panel js-close-preco ed-close-btn">✕ Fechar preços</button>
         </div>
 
-      </div>
-    </section>
-
-<section class="section pricing-section sphere-panel" id="preco" style="display: none;">
-        <div class="panel-header-close-bar text-right container"><button type="button" class="btn-hide-sphere-panel js-close-preco">✕ Fechar Área de Preço</button></div>
-      <div class="container">
-        <div class="section-header text-center">
-          <span class="section-tag">Transparência Total</span>
-          <h2 class="section-title">Investimento claro e sem taxas escondidas</h2>
-          <p class="section-description">
-            Escolha o plano ideal para as necessidades e o momento atual da sua empresa:
-          </p>
-        </div>
-
-        <!-- Cards de Preços (Grid de Planos) -->
-        <div class="pricing-plans-grid">
-          
+        <div class="ed-plans-grid">
           <!-- Plano 01: Plano Essencial -->
-          <div class="pricing-card">
-            <div class="pricing-badge-popular">Plano Essencial</div>
-            
-            <div class="plan-header text-center">
-              <h3 class="plan-title">Plano Essencial</h3>
-              <div class="plan-target-audience">
-                <strong>Indicado para:</strong> Pequenos negócios que precisam de uma presença profissional na internet, com um site de página única (One Page), apresentação da empresa, serviços, localização e contato.
+          <article class="ed-plan-card">
+            <div class="ed-plan-head">
+              <div class="ed-plan-title-row">
+                <h3 class="ed-plan-title">Plano Essencial</h3>
+                <span class="ed-plan-tag">ONE PAGE</span>
+              </div>
+              <p class="ed-plan-desc">
+                Pequenos negócios que precisam de presença profissional em página única: empresa, serviços, localização e contato direto.
+              </p>
+            </div>
+
+            <div class="ed-plan-numbers">
+              <div class="ed-price-col">
+                <span class="ed-price-label">CRIAÇÃO (SETUP)</span>
+                <div class="ed-price-figure">
+                  <span class="ed-curr">R$</span><span class="ed-amt">497</span><span class="ed-dec">,00</span>
+                </div>
+                <span class="ed-price-note">ou 2x de R$ 248,50</span>
+              </div>
+              <div class="ed-price-sep" aria-hidden="true">+</div>
+              <div class="ed-price-col">
+                <span class="ed-price-label">MANUTENÇÃO</span>
+                <div class="ed-price-figure">
+                  <span class="ed-curr">R$</span><span class="ed-amt">47</span><span class="ed-dec">,00</span><span class="ed-per">/mês</span>
+                </div>
+                <span class="ed-price-note">Hospedagem, SSL e suporte</span>
               </div>
             </div>
 
-            <div class="pricing-grid">
-              <!-- Setup Box -->
-              <div class="price-block setup-block">
-                <span class="price-label">Criação do Site (Setup)</span>
-                <div class="price-value">
-                  <span class="currency">R$</span>
-                  <span class="amount">497</span>
-                  <span class="cents">,00</span>
-                </div>
-                <div class="payment-terms">
-                  <span class="badge-terms">Condição Facilitada</span>
-                  <p>50% na entrada e 50% na entrega do site.</p>
-                </div>
-              </div>
-
-              <!-- Plus Separator -->
-              <div class="pricing-divider">
-                <span>+</span>
-              </div>
-
-              <!-- Mensalidade Box -->
-              <div class="price-block monthly-block">
-                <span class="price-label">Manutenção Mensal</span>
-                <div class="price-value">
-                  <span class="currency">R$</span>
-                  <span class="amount">47</span>
-                  <span class="cents">,00</span>
-                  <span class="period">/ mês</span>
-                </div>
-                <p class="monthly-subtext">Hospedagem rápida, certificado SSL e suporte técnico contínuo.</p>
-              </div>
-            </div>
-
-            <!-- Botão Ver o que está incluso no plano -->
-            <div class="pricing-drawer-toggle-wrap">
-              <button type="button" class="btn-toggle-includes js-toggle-includes" aria-expanded="false" aria-controls="includes-essencial" id="btn-toggle-essencial">
-                <span class="toggle-btn-text">Ver o que está incluso no plano</span>
+            <div class="ed-plan-drawer-wrap">
+              <button type="button" class="btn-toggle-includes js-toggle-includes ed-toggle-includes" aria-expanded="false" aria-controls="includes-essencial" id="btn-toggle-essencial">
+                <span class="toggle-btn-text">Ver o que está incluso</span>
                 <span class="toggle-btn-icon" aria-hidden="true">
                   <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
                     <polyline points="6 9 12 15 18 9"></polyline>
@@ -474,120 +348,59 @@
               </button>
             </div>
 
-            <!-- O que inclui? -->
-            <div class="pricing-includes pricing-drawer-content" id="includes-essencial" hidden>
-              <div class="text-center" style="margin-bottom: 12px;">
-                <span class="includes-plus-badge">Recursos Inclusos no Plano</span>
-                <h4 class="includes-title" style="margin-bottom: 0;">O que está incluso:</h4>
-              </div>
-              <ul class="includes-list">
-                <li>
-                  <div class="check-icon">✓</div>
-                  <div class="include-desc">
-                    <strong>Site de página única (One Page)</strong>
-                    <span>Estrutura moderna, ágil e direta ao ponto para conversão de contatos.</span>
-                  </div>
-                </li>
-                <li>
-                  <div class="check-icon">✓</div>
-                  <div class="include-desc">
-                    <strong>Apresentação da empresa e serviços</strong>
-                    <span>Informações claras dos seus serviços, horários e proposta do negócio.</span>
-                  </div>
-                </li>
-                <li>
-                  <div class="check-icon">✓</div>
-                  <div class="include-desc">
-                    <strong>Localização e mapa integrado</strong>
-                    <span>Facilidade para clientes encontrarem o seu comércio físico.</span>
-                  </div>
-                </li>
-                <li>
-                  <div class="check-icon">✓</div>
-                  <div class="include-desc">
-                    <strong>Botão direto para WhatsApp</strong>
-                    <span>Canal de contato imediato posicionado de forma estratégica.</span>
-                  </div>
-                </li>
-                <li>
-                  <div class="check-icon">✓</div>
-                  <div class="include-desc">
-                    <strong>Hospedagem, certificado SSL e suporte</strong>
-                    <span>Estabilidade em servidores rápidos e suporte técnico via WhatsApp.</span>
-                  </div>
-                </li>
-                <li>
-                  <div class="check-icon">✓</div>
-                  <div class="include-desc">
-                    <strong>Prazo de entrega ágil</strong>
-                    <span>Até 5 dias úteis após o recebimento de todas as informações necessárias.</span>
-                  </div>
-                </li>
+            <div class="pricing-includes pricing-drawer-content ed-includes-drawer" id="includes-essencial" hidden>
+              <ul class="ed-includes-list">
+                <li><strong>Site de página única (One Page)</strong> — Estrutura ágil e direta para conversão de contatos.</li>
+                <li><strong>Empresa e serviços</strong> — Horários, diferenciais e proposta clara do negócio.</li>
+                <li><strong>Localização e mapa integrado</strong> — Facilidade para encontrarem seu comércio físico.</li>
+                <li><strong>Botão direto para WhatsApp</strong> — Canal imediato posicionado de forma estratégica.</li>
+                <li><strong>Hospedagem, SSL e suporte</strong> — Servidores rápidos e suporte técnico contínuo.</li>
+                <li><strong>Entrega em até 5 dias úteis</strong> — Após o envio das informações necessárias.</li>
               </ul>
             </div>
 
-            <!-- Botão de Ação -->
-            <div class="pricing-action text-center">
-              <a href="https://wa.me/5519999118617?text=Ol%C3%A1!%20Gostaria%20de%20fechar%20o%20Plano%20Essencial%20da%20Rida%20(Setup%20R$%20497%20+%20R$%2047/m%C3%AAs)." data-text="Olá! Gostaria de fechar o Plano Essencial da Rida (Setup R$ 497 + R$ 47/mês)." target="_blank" rel="noopener noreferrer" class="btn-whatsapp btn-whatsapp-lg js-whatsapp-link">
-                <span class="whatsapp-icon-circle">
-                  <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
-                    <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766 0-3.18-2.587-5.771-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.299.144.347.491 1.2.534 1.287.043.087.072.188.014.303-.058.116-.087.188-.173.289l-.26.303c-.087.086-.177.18-.076.353.101.173.449.741.964 1.2.662.591 1.221.774 1.394.86.173.086.275.072.376-.044.101-.116.433-.506.549-.68.116-.173.231-.144.39-.086s1.011.477 1.184.564.289.13.332.202c.044.073.044.419-.1.824z"/>
-                  </svg>
-                </span>
+            <div class="ed-plan-actions">
+              <a href="https://wa.me/5519999118617?text=Ol%C3%A1!%20Gostaria%20de%20fechar%20o%20Plano%20Essencial%20da%20Rida%20(Setup%20R$%20497%20+%20R$%2047/m%C3%AAs)." data-text="Olá! Gostaria de fechar o Plano Essencial da Rida (Setup R$ 497 + R$ 47/mês)." target="_blank" rel="noopener noreferrer" class="btn-hero-secondary ed-plan-cta js-whatsapp-link">
                 <span>Escolher Plano Essencial</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
               </a>
-              <span class="guarantee-text">Sem fidelidade obrigatória • Transparência de verdade</span>
+              <span class="ed-plan-guarantee">Sem fidelidade obrigatória • Transparência total</span>
             </div>
-          </div>
+          </article>
 
           <!-- Plano 02: Plano Personalizado -->
-          <div class="pricing-card featured-pricing-card">
-            <div class="pricing-badge-popular">Destaque • Mais Completo</div>
-            
-            <div class="plan-header text-center">
-              <h3 class="plan-title">Plano Personalizado</h3>
-              <div class="plan-target-audience">
-                <strong>Indicado para:</strong> Empresas que precisam de uma apresentação mais completa, com múltiplas seções, catálogo ou portfólio organizado e estrutura visual mais personalizada.
+          <article class="ed-plan-card is-featured">
+            <div class="ed-plan-head">
+              <div class="ed-plan-title-row">
+                <h3 class="ed-plan-title">Plano Personalizado</h3>
+                <span class="ed-plan-tag is-featured">MAIS COMPLETO</span>
+              </div>
+              <p class="ed-plan-desc">
+                Empresas que precisam de apresentação completa: múltiplas seções, catálogo ou portfólio organizado e visual sob medida.
+              </p>
+            </div>
+
+            <div class="ed-plan-numbers">
+              <div class="ed-price-col">
+                <span class="ed-price-label">CRIAÇÃO (SETUP)</span>
+                <div class="ed-price-figure">
+                  <span class="ed-curr">R$</span><span class="ed-amt">797</span><span class="ed-dec">,00</span>
+                </div>
+                <span class="ed-price-note">ou 2x de R$ 398,50</span>
+              </div>
+              <div class="ed-price-sep" aria-hidden="true">+</div>
+              <div class="ed-price-col">
+                <span class="ed-price-label">MANUTENÇÃO</span>
+                <div class="ed-price-figure">
+                  <span class="ed-curr">R$</span><span class="ed-amt">77</span><span class="ed-dec">,00</span><span class="ed-per">/mês</span>
+                </div>
+                <span class="ed-price-note">Alta performance e prioridade</span>
               </div>
             </div>
 
-            <div class="pricing-grid">
-              <!-- Setup Box -->
-              <div class="price-block setup-block">
-                <span class="price-label">Criação do Site (Setup)</span>
-                <div class="price-value">
-                  <span class="currency">R$</span>
-                  <span class="amount">797</span>
-                  <span class="cents">,00</span>
-                </div>
-                <div class="payment-terms">
-                  <span class="badge-terms">Condição Facilitada</span>
-                  <p>50% na entrada e 50% na entrega do site.</p>
-                </div>
-              </div>
-
-              <!-- Plus Separator -->
-              <div class="pricing-divider">
-                <span>+</span>
-              </div>
-
-              <!-- Mensalidade Box -->
-              <div class="price-block monthly-block">
-                <span class="price-label">Manutenção Mensal</span>
-                <div class="price-value">
-                  <span class="currency">R$</span>
-                  <span class="amount">77</span>
-                  <span class="cents">,00</span>
-                  <span class="period">/ mês</span>
-                </div>
-                <p class="monthly-subtext">Hospedagem de alta performance, certificado SSL e atualizações prioritárias.</p>
-              </div>
-            </div>
-
-            <!-- Botão Ver o que está incluso no plano -->
-            <div class="pricing-drawer-toggle-wrap">
-              <button type="button" class="btn-toggle-includes js-toggle-includes" aria-expanded="false" aria-controls="includes-personalizado" id="btn-toggle-personalizado">
-                <span class="toggle-btn-text">Ver o que está incluso no plano</span>
+            <div class="ed-plan-drawer-wrap">
+              <button type="button" class="btn-toggle-includes js-toggle-includes ed-toggle-includes" aria-expanded="false" aria-controls="includes-personalizado" id="btn-toggle-personalizado">
+                <span class="toggle-btn-text">Ver o que está incluso</span>
                 <span class="toggle-btn-icon" aria-hidden="true">
                   <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
                     <polyline points="6 9 12 15 18 9"></polyline>
@@ -596,78 +409,26 @@
               </button>
             </div>
 
-            <!-- O que inclui? -->
-            <div class="pricing-includes pricing-drawer-content" id="includes-personalizado" hidden>
-              <div class="text-center" style="margin-bottom: 12px;">
-                <span class="includes-plus-badge">Recursos Inclusos no Plano</span>
-                <h4 class="includes-title" style="margin-bottom: 0;">O que está incluso:</h4>
-              </div>
-              <ul class="includes-list">
-                <li>
-                  <div class="check-icon">✓</div>
-                  <div class="include-desc">
-                    <strong>Site com múltiplas seções</strong>
-                    <span>Estrutura completa com páginas e áreas dedicadas para apresentar a marca em profundidade.</span>
-                  </div>
-                </li>
-                <li>
-                  <div class="check-icon">✓</div>
-                  <div class="include-desc">
-                    <strong>Estrutura visual mais personalizada</strong>
-                    <span>Design sob medida alinhado à identidade e posicionamento da empresa.</span>
-                  </div>
-                </li>
-                <li>
-                  <div class="check-icon">✓</div>
-                  <div class="include-desc">
-                    <strong>Catálogo ou portfólio organizado</strong>
-                    <span>Apresentação elegante de produtos, itens de cardápio, projetos ou fotos.</span>
-                  </div>
-                </li>
-                <li>
-                  <div class="check-icon">✓</div>
-                  <div class="include-desc">
-                    <strong>Apresentação detalhada dos serviços</strong>
-                    <span>Detalhamento dos diferenciais e soluções oferecidas pelo seu negócio.</span>
-                  </div>
-                </li>
-                <li>
-                  <div class="check-icon">✓</div>
-                  <div class="include-desc">
-                    <strong>Integração com WhatsApp e Google Maps</strong>
-                    <span>Localização interativa e pontos estratégicos para contato direto.</span>
-                  </div>
-                </li>
-                <li>
-                  <div class="check-icon">✓</div>
-                  <div class="include-desc">
-                    <strong>Hospedagem, suporte e atualizações prioritárias</strong>
-                    <span>Atendimento prioritário para mudanças e servidores de alta performance.</span>
-                  </div>
-                </li>
-                <li>
-                  <div class="check-icon">✓</div>
-                  <div class="include-desc">
-                    <strong>Prazo de entrega ágil</strong>
-                    <span>Até 5 dias úteis após o recebimento de todas as informações necessárias.</span>
-                  </div>
-                </li>
+            <div class="pricing-includes pricing-drawer-content ed-includes-drawer" id="includes-personalizado" hidden>
+              <ul class="ed-includes-list">
+                <li><strong>Site com múltiplas seções</strong> — Páginas e áreas dedicadas para apresentar a marca em profundidade.</li>
+                <li><strong>Estrutura visual personalizada</strong> — Design sob medida alinhado ao posicionamento da empresa.</li>
+                <li><strong>Catálogo ou portfólio organizado</strong> — Apresentação elegante de produtos, cardápios, projetos ou fotos.</li>
+                <li><strong>Detalhamento de serviços</strong> — Destaque completo para seus diferenciais e soluções.</li>
+                <li><strong>WhatsApp e Google Maps</strong> — Localização interativa e pontos estratégicos de conversão.</li>
+                <li><strong>Hospedagem e suporte prioritário</strong> — Atualizações prioritárias e servidores de alta performance.</li>
+                <li><strong>Entrega em até 5 dias úteis</strong> — Após o envio das informações necessárias.</li>
               </ul>
             </div>
 
-            <!-- Botão de Ação -->
-            <div class="pricing-action text-center">
-              <a href="https://wa.me/5519999118617?text=Ol%C3%A1!%20Gostaria%20de%20fechar%20o%20Plano%20Personalizado%20da%20Rida%20(Setup%20R$%20797%20+%20R$%2077/m%C3%AAs)." data-text="Olá! Gostaria de fechar o Plano Personalizado da Rida (Setup R$ 797 + R$ 77/mês)." target="_blank" rel="noopener noreferrer" class="btn-whatsapp btn-whatsapp-lg js-whatsapp-link">
-                <span class="whatsapp-icon-circle">
-                  <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
-                    <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766 0-3.18-2.587-5.771-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.299.144.347.491 1.2.534 1.287.043.087.072.188.014.303-.058.116-.087.188-.173.289l-.26.303c-.087.086-.177.18-.076.353.101.173.449.741.964 1.2.662.591 1.221.774 1.394.86.173.086.275.072.376-.044.101-.116.433-.506.549-.68.116-.173.231-.144.39-.086s1.011.477 1.184.564.289.13.332.202c.044.073.044.419-.1.824z"/>
-                  </svg>
-                </span>
+            <div class="ed-plan-actions">
+              <a href="https://wa.me/5519999118617?text=Ol%C3%A1!%20Gostaria%20de%20fechar%20o%20Plano%20Personalizado%20da%20Rida%20(Setup%20R$%20797%20+%20R$%2077/m%C3%AAs)." data-text="Olá! Gostaria de fechar o Plano Personalizado da Rida (Setup R$ 797 + R$ 77/mês)." target="_blank" rel="noopener noreferrer" class="btn-hero-primary ed-plan-cta js-whatsapp-link">
                 <span>Escolher Plano Personalizado</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
               </a>
-              <span class="guarantee-text">Sem fidelidade obrigatória • Suporte prioritário</span>
+              <span class="ed-plan-guarantee">Sem fidelidade obrigatória • Suporte prioritário</span>
             </div>
-          </div>
+          </article>
 
           <!-- ========================================================
                PLANO 03: PLANO RIDA PRO (SITE + SISTEMA)
@@ -904,14 +665,16 @@
       </section>
 
     <!-- ================= 5. CENTRAL DE INFORMAÇÕES ADICIONAIS (ON DEMAND) ================= -->
-    <section class="section extra-hub-section" id="mais-informacoes">
+    <section class="section extra-hub-section ed-extra-hub" id="mais-informacoes" style="display: none;">
       <div class="container">
-        <div class="section-header text-center">
-          <span class="section-tag">Informações Detalhadas</span>
-          <h2 class="section-title">Deseja saber mais antes de contratar?</h2>
-          <p class="section-description">
-            Clique no assunto de seu interesse para ver todos os detalhes e diferenciais da nossa agência:
-          </p>
+        <div class="ed-pricing-topbar">
+          <div class="ed-pricing-heading-group">
+            <h2 class="ed-pricing-title">Deseja saber mais antes de contratar?</h2>
+            <p class="ed-pricing-sub">
+              Clique no assunto de seu interesse para ver todos os detalhes e diferenciais da nossa agência.
+            </p>
+          </div>
+          <button type="button" class="btn-hide-sphere-panel js-close-info ed-close-btn">✕ Fechar informações</button>
         </div>
 
         <!-- 3 Botões de Acesso Rápido -->
@@ -1260,12 +1023,22 @@
 </main>
 
   <!-- ================= 7. RODAPÉ (FOOTER) / CONTATO ================= -->
-  <footer class="site-footer" id="contato">
-    <div class="container footer-main">
-      <div class="footer-grid">
-        
+  <footer class="site-footer ed-footer" id="contato">
+    <div class="container">
+      <div class="ed-footer-cta-band">
+        <div class="ed-footer-cta-copy">
+          <h2 class="ed-footer-headline">Pronto para colocar sua empresa no ar?</h2>
+          <p class="ed-footer-sub">Atendimento direto com Davi e Ricardo — entrega ágil e pagamento facilitado em 2x.</p>
+        </div>
+        <a href="https://wa.me/5519999118617?text=Ol%C3%A1!%20Quero%20iniciar%20meu%20site%20profissional%20com%20a%20Rida." target="_blank" rel="noopener noreferrer" class="btn-hero-primary js-whatsapp-link">
+          <span>Chamar no WhatsApp</span>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+        </a>
+      </div>
+
+      <div class="ed-footer-grid">
         <!-- Coluna 1: Logo e Identidade -->
-        <div class="footer-col footer-about">
+        <div class="ed-footer-col">
           <div class="brand-logo footer-logo">
             <div class="logo-box">
               <img src="assets/images/logo-rida.png" alt="Logo Rida" class="brand-logo-img">
@@ -1275,87 +1048,55 @@
               <span class="agency-tagline">Sites Profissionais</span>
             </div>
           </div>
-          <p class="footer-desc">
-            Criação de sites modernos, rápidos e focados em facilitar o contato entre clientes e empresas.
+          <p class="ed-footer-desc">
+            Sites modernos, rápidos e pensados para transformar visitantes em clientes no WhatsApp.
           </p>
-          <div class="founders-badge">
-            <span class="founders-label">Fundadores:</span>
+          <div class="ed-footer-founders">
+            <span class="ed-mono-label">FUNDADORES</span>
             <strong>Davi Xavier &amp; Ricardo Veríssimo</strong>
           </div>
         </div>
 
         <!-- Coluna 2: Navegação Rápida -->
-        <div class="footer-col">
-          <h4 class="footer-heading">Navegação</h4>
-          <ul class="footer-links">
-            <li><a href="#inicio">Início</a></li>
-            <li><a href="#portfolio">Projetos</a></li>
-            <li><a href="#preco">Preços</a></li>
-            <li><a href="#como-funciona">Começando</a></li>
-            <li><a href="#mais-informacoes">Informações</a></li>
-            <li><a href="#contato">Contato</a></li>
+        <div class="ed-footer-col">
+          <h4 class="ed-footer-heading">NAVEGAÇÃO</h4>
+          <ul class="ed-footer-links">
+            <li><a href="#inicio">Início &amp; Modelos</a></li>
+            <li><a href="#preco" class="js-trigger-preco">Planos e Preços</a></li>
+            <li><a href="#como-funciona" class="js-trigger-como-funciona">Como Funciona</a></li>
+            <li><a href="#mais-informacoes" class="js-trigger-info">Mais Informações</a></li>
+            <li><a href="login.html">Área do Cliente</a></li>
           </ul>
         </div>
 
         <!-- Coluna 3: Contato Direto -->
-        <div class="footer-col">
-          <h4 class="footer-heading">Fale Conosco</h4>
-          <ul class="contact-list">
-            <li>
-              <span class="contact-icon">
-                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
-                  <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766 0-3.18-2.587-5.771-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.299.144.347.491 1.2.534 1.287.043.087.072.188.014.303-.058.116-.087.188-.173.289l-.26.303c-.087.086-.177.18-.076.353.101.173.449.741.964 1.2.662.591 1.221.774 1.394.86.173.086.275.072.376-.044.101-.116.433-.506.549-.68.116-.173.231-.144.39-.086s1.011.477 1.184.564.289.13.332.202c.044.073.044.419-.1.824z"/>
-                </svg>
-              </span>
-              <div class="contact-info">
-                <div style="display: flex; align-items: center; gap: 6px;">
-                  <span class="contact-type">WhatsApp</span>
-                  <span class="badge-primary-contact">Comercial & Suporte</span>
-                </div>
-                <a href="https://wa.me/5519999118617" target="_blank" rel="noopener noreferrer" class="contact-link js-contact-whatsapp">
-                  (19) 99911-8617
-                </a>
-              </div>
-            </li>
-            <li>
-              <span class="contact-icon">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
-                  <polyline points="22,6 12,13 2,6"></polyline>
-                </svg>
-              </span>
-              <div class="contact-info">
-                <span class="contact-type">E-mail Comercial</span>
-                <a href="mailto:rida.xv10@gmail.com" class="contact-link js-contact-email">
-                  rida.xv10@gmail.com
-                </a>
-              </div>
-            </li>
-          </ul>
-
-          <div class="footer-cta-box" style="margin-top: 14px;">
-            <span class="cta-box-text">Quer iniciar o seu projeto hoje?</span>
-            <a href="https://wa.me/5519999118617" target="_blank" rel="noopener noreferrer" class="btn-whatsapp btn-whatsapp-sm js-whatsapp-link">
-              <span>Chamar no WhatsApp Comercial</span>
-            </a>
+        <div class="ed-footer-col">
+          <h4 class="ed-footer-heading">CONTATO DIRETO</h4>
+          <div class="ed-footer-contact-list">
+            <div class="ed-contact-item">
+              <span class="ed-mono-label">WHATSAPP // COMERCIAL &amp; SUPORTE</span>
+              <a href="https://wa.me/5519999118617" target="_blank" rel="noopener noreferrer" class="ed-contact-value js-contact-whatsapp">
+                (19) 99911-8617
+              </a>
+            </div>
+            <div class="ed-contact-item">
+              <span class="ed-mono-label">E-MAIL COMERCIAL</span>
+              <a href="mailto:rida.xv10@gmail.com" class="ed-contact-value js-contact-email">
+                rida.xv10@gmail.com
+              </a>
+            </div>
           </div>
         </div>
-
       </div>
 
       <!-- Copyright e Assinatura -->
-      <div class="footer-bottom">
-        <div class="footer-bottom-copy">
-          <p>
-            Desenvolvido por <strong class="js-agency-name">Rida</strong> © 2026 - Soluções digitais para empresas e comércios.
-          </p>
-          <p class="creators-note">
-            Criado por <strong>Davi Xavier</strong> e <strong>Ricardo Veríssimo</strong>.
-          </p>
-        </div>
-        <div class="footer-bottom-badges">
-          <span class="pill-secure">Hospedagem Segura</span>
-          <span class="pill-secure">Pensado para Celular</span>
+      <div class="ed-footer-bottom">
+        <p class="ed-footer-copy">
+          <strong class="js-agency-name">Rida</strong> © 2026 — Criado por <strong>Davi Xavier</strong> e <strong>Ricardo Veríssimo</strong>.
+        </p>
+        <div class="ed-footer-tags">
+          <span>HOSPEDAGEM SEGURA</span>
+          <span>MOBILE FIRST</span>
         </div>
       </div>
     </div>

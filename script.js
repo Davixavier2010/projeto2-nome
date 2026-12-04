@@ -46,6 +46,7 @@ document.addEventListener("DOMContentLoaded", () => {
   initSpherePanels();
   initExtraHub();
   initHeroInteractiveLogo();
+  initHeroFannedCarousel();
 });
 
 /**
@@ -928,6 +929,36 @@ function initSpherePanels() {
     });
   });
 
+  // Abrir e fechar Mais Informações sob demanda
+  const infoSection = document.getElementById("mais-informacoes");
+  function openInfo() {
+    if (!infoSection) return;
+    infoSection.style.display = "block";
+    setTimeout(() => {
+      infoSection.scrollIntoView({ behavior: "smooth", block: "start" });
+    }, 40);
+  }
+  function closeInfo() {
+    if (!infoSection) return;
+    infoSection.style.display = "none";
+  }
+
+  document.querySelectorAll(".js-trigger-info, a[href='#mais-informacoes']").forEach(el => {
+    el.addEventListener("click", (e) => {
+      e.preventDefault();
+      openInfo();
+    });
+  });
+
+  document.querySelectorAll(".js-close-info").forEach(btn => {
+    btn.addEventListener("click", (e) => {
+      e.preventDefault();
+      closeInfo();
+    });
+  });
+
+  if (window.location.hash === "#mais-informacoes") openInfo();
+
   // Botões de fechar/ocultar
   document.querySelectorAll(".js-close-preco").forEach(btn => {
     btn.addEventListener("click", (e) => {
@@ -1081,4 +1112,167 @@ function initSiteSplash() {
     clearTimeout(timer);
     dismissSplash();
   }, { once: true });
+}
+
+
+// ==============================================================================
+// CARROSSEL EM LEQUE DA PRIMEIRA DOBRA (FRAMER MOTION SPRING PHYSICS)
+// ==============================================================================
+function initHeroFannedCarousel() {
+  const deck = document.getElementById("heroFannedDeck");
+  const dialRing = document.getElementById("heroDialRing");
+  const categoryLabel = document.getElementById("heroCarouselCategory");
+  const prevBtn = document.getElementById("heroCarouselPrev");
+  const nextBtn = document.getElementById("heroCarouselNext");
+
+  if (!deck) return;
+
+  const cards = Array.from(deck.querySelectorAll(".fanned-card"));
+  const total = cards.length;
+  if (total === 0) return;
+
+  let activeIndex = 0;
+  let motionLib = null;
+  const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  import("https://cdn.jsdelivr.net/npm/motion@11.11.13/+esm")
+    .then((mod) => {
+      motionLib = mod;
+      runHeroEntrance();
+    })
+    .catch(() => {});
+
+  function getOffset(index) {
+    let diff = index - activeIndex;
+    if (diff > total / 2) diff -= total;
+    if (diff < -total / 2) diff += total;
+    return diff;
+  }
+
+  function animateElement(el, keyframes, options) {
+    if (prefersReduced) {
+      Object.assign(el.style, {
+        transform: keyframes.transform || "",
+        opacity: keyframes.opacity !== undefined ? String(keyframes.opacity) : ""
+      });
+      return;
+    }
+    if (motionLib && typeof motionLib.animate === "function") {
+      motionLib.animate(el, keyframes, {
+        type: "spring",
+        stiffness: 280,
+        damping: 24,
+        mass: 0.9,
+        ...options
+      });
+    } else {
+      el.style.transition = "transform 0.52s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.4s ease";
+      if (keyframes.transform !== undefined) el.style.transform = keyframes.transform;
+      if (keyframes.opacity !== undefined) el.style.opacity = String(keyframes.opacity);
+    }
+  }
+
+  function renderDeck(isInitial = false) {
+    const isMobile = window.innerWidth <= 768;
+    const spreadX = isMobile ? 52 : 90;
+    const spreadY = isMobile ? 8 : 10;
+    const rotateStep = isMobile ? 8 : 10;
+
+    cards.forEach((card, idx) => {
+      const offset = getOffset(idx);
+      const absOffset = Math.abs(offset);
+      const isCenter = offset === 0;
+
+      const tx = offset * spreadX;
+      const ty = absOffset * spreadY;
+      const rot = offset * rotateStep;
+      const scale = isCenter ? 1 : Math.max(0.88, 1 - absOffset * 0.055);
+      const opacity = absOffset > 2 ? 0 : 1;
+      const zIndex = 20 - absOffset * 3;
+
+      card.style.zIndex = String(zIndex);
+      card.style.filter = isCenter ? "none" : `brightness(${Math.max(0.85, 1 - absOffset * 0.07)})`;
+      card.classList.toggle("is-center", isCenter);
+      card.setAttribute("aria-hidden", absOffset > 2 ? "true" : "false");
+
+      const targetTransform = `translateX(${tx}px) translateY(${ty}px) rotate(${rot}deg) scale(${scale})`;
+
+      if (isInitial && !prefersReduced) {
+        card.style.opacity = "0";
+        card.style.transform = "translateY(34px) scale(0.92)";
+        requestAnimationFrame(() => {
+          animateElement(card, { transform: targetTransform, opacity }, { delay: idx * 0.05 });
+        });
+      } else {
+        animateElement(card, { transform: targetTransform, opacity });
+      }
+    });
+
+    if (dialRing) {
+      const ringAngle = activeIndex * (360 / total);
+      dialRing.style.transform = `rotate(${ringAngle}deg)`;
+    }
+
+    const activeCard = cards[activeIndex];
+    if (activeCard && categoryLabel) {
+      categoryLabel.textContent = activeCard.getAttribute("data-category") || "PROJETO";
+    }
+  }
+
+  function goTo(newIndex) {
+    activeIndex = ((newIndex % total) + total) % total;
+    renderDeck(false);
+  }
+
+  function runHeroEntrance() {
+    if (prefersReduced || !motionLib || typeof motionLib.animate !== "function") return;
+    const wordmark = document.querySelector(".hero-wordmark");
+    const ribbon = document.querySelector(".hero-ribbon");
+    const footer = document.querySelector(".hero-persuade-footer");
+    if (ribbon) {
+      motionLib.animate(ribbon, { opacity: [0, 1], y: [-24, 0] }, { duration: 0.6, easing: [0.16, 1, 0.3, 1] });
+    }
+    if (wordmark) {
+      motionLib.animate(wordmark, { opacity: [0, 1], y: [20, 0] }, { duration: 0.55, delay: 0.08, easing: [0.16, 1, 0.3, 1] });
+    }
+    if (footer) {
+      motionLib.animate(footer, { opacity: [0, 1], y: [14, 0] }, { duration: 0.5, delay: 0.2, easing: [0.16, 1, 0.3, 1] });
+    }
+  }
+
+  cards.forEach((card, idx) => {
+    card.addEventListener("click", () => {
+      if (idx !== activeIndex) {
+        goTo(idx);
+        return;
+      }
+      const targetUrl = card.getAttribute("data-url");
+      if (!targetUrl) return;
+      if (targetUrl.startsWith("http")) {
+        window.open(targetUrl, "_blank", "noopener,noreferrer");
+      } else {
+        const targetEl = document.querySelector(targetUrl);
+        if (targetEl) targetEl.scrollIntoView({ behavior: "smooth" });
+      }
+    });
+  });
+
+  if (prevBtn) prevBtn.addEventListener("click", () => goTo(activeIndex - 1));
+  if (nextBtn) nextBtn.addEventListener("click", () => goTo(activeIndex + 1));
+
+  let touchStartX = 0;
+  deck.addEventListener("touchstart", (e) => {
+    touchStartX = e.changedTouches[0].clientX;
+  }, { passive: true });
+
+  deck.addEventListener("touchend", (e) => {
+    const deltaX = e.changedTouches[0].clientX - touchStartX;
+    if (Math.abs(deltaX) > 40) {
+      goTo(deltaX < 0 ? activeIndex + 1 : activeIndex - 1);
+    }
+  }, { passive: true });
+
+  window.addEventListener("resize", () => renderDeck(false));
+
+  renderDeck(true);
 }
