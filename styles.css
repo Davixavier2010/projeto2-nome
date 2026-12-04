@@ -6772,6 +6772,8 @@ body:not(.dark-mode) .site-header {
 }
 
 .hero-meta-divider {
+  display: flex;
+  justify-content: center;
   padding: 12px 0;
   border-top: 1px solid var(--ed-line);
   border-bottom: 1px solid var(--ed-line);
