@@ -47,6 +47,7 @@ document.addEventListener("DOMContentLoaded", () => {
   initExtraHub();
   initHeroInteractiveLogo();
   initHeroFannedCarousel();
+  initFooterAccordions();
 });
 
 /**
@@ -1280,4 +1281,24 @@ function initHeroFannedCarousel() {
   window.addEventListener("resize", () => renderDeck(false));
 
   renderDeck(true);
+}
+
+// ==============================================================================
+// BOTÕES EXPANSÍVEIS DO RODAPÉ (NAVEGAÇÃO & CONTATO DIRETO)
+// ==============================================================================
+function initFooterAccordions() {
+  const toggles = document.querySelectorAll(".ed-footer-toggle");
+  if (!toggles.length) return;
+
+  toggles.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const targetId = btn.getAttribute("aria-controls");
+      const panel = targetId ? document.getElementById(targetId) : null;
+      if (!panel) return;
+
+      const isExpanded = btn.getAttribute("aria-expanded") === "true";
+      btn.setAttribute("aria-expanded", isExpanded ? "false" : "true");
+      panel.hidden = isExpanded;
+    });
+  });
 }

@@ -42,14 +42,6 @@
   </div>
 
 
-  <!-- ================= TOP ANNOUNCEMENT BANNER ================= -->
-  <div class="top-bar">
-    <div class="container top-bar-content">
-      <span>Oferta para empresas &amp; comércios: <strong>Setup em 2x a partir de R$ 248,50</strong> (50% na entrega)!</span>
-      <a href="#preco" class="top-bar-link">Ver detalhes →</a>
-    </div>
-  </div>
-
   <!-- ================= NAVBAR ================= -->
   <header class="site-header" id="header">
     <div class="container nav-container">
@@ -1066,10 +1058,13 @@
           </div>
         </div>
 
-        <!-- Coluna 2: Navegação Rápida -->
+        <!-- Coluna 2: Navegação Rápida (Botão Expansível) -->
         <div class="ed-footer-col">
-          <h4 class="ed-footer-heading">NAVEGAÇÃO</h4>
-          <ul class="ed-footer-links">
+          <button type="button" class="ed-footer-toggle" aria-expanded="false" aria-controls="footerNavList">
+            <span>NAVEGAÇÃO</span>
+            <svg class="ed-toggle-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          <ul class="ed-footer-links ed-footer-collapse" id="footerNavList" hidden>
             <li><a href="#inicio">Início &amp; Modelos</a></li>
             <li><a href="#preco" class="js-trigger-preco">Planos e Preços</a></li>
             <li><a href="#como-funciona" class="js-trigger-como-funciona">Como Funciona</a></li>
@@ -1078,10 +1073,13 @@
           </ul>
         </div>
 
-        <!-- Coluna 3: Contato Direto -->
+        <!-- Coluna 3: Contato Direto (Botão Expansível) -->
         <div class="ed-footer-col">
-          <h4 class="ed-footer-heading">CONTATO DIRETO</h4>
-          <div class="ed-footer-contact-list">
+          <button type="button" class="ed-footer-toggle" aria-expanded="false" aria-controls="footerContactList">
+            <span>CONTATO DIRETO</span>
+            <svg class="ed-toggle-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          <div class="ed-footer-contact-list ed-footer-collapse" id="footerContactList" hidden>
             <div class="ed-contact-item">
               <span class="ed-mono-label">WHATSAPP // COMERCIAL &amp; SUPORTE</span>
               <a href="https://wa.me/5519999118617" target="_blank" rel="noopener noreferrer" class="ed-contact-value js-contact-whatsapp">

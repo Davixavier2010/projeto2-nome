@@ -8123,3 +8123,43 @@ body.dark-mode .ed-site-splash .splash-subtitle {
     font-size: 0.95rem;
   }
 }
+
+/* ==========================================================================
+   BOTÕES EXPANSÍVEIS MINIMALISTAS DO RODAPÉ (NAVEGAÇÃO & CONTATO DIRETO)
+   ========================================================================== */
+.ed-footer-toggle {
+  background: transparent;
+  border: none;
+  padding: 6px 0;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--ed-ribbon);
+  transition: opacity 0.2s ease;
+}
+
+.ed-footer-toggle:hover {
+  opacity: 0.8;
+}
+
+.ed-toggle-chevron {
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.ed-footer-toggle[aria-expanded="true"] .ed-toggle-chevron {
+  transform: rotate(180deg);
+}
+
+.ed-footer-collapse {
+  margin-top: 12px;
+}
+
+.ed-footer-collapse[hidden] {
+  display: none !important;
+}
