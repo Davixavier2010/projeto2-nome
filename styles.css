@@ -8104,3 +8104,22 @@ body.dark-mode .ed-site-splash .splash-subtitle {
   text-transform: uppercase;
   color: #3B82F6 !important;
 }
+
+/* ==========================================================================
+   GALERIA 3D NO CELULAR (TAMANHO DO CARD E ENQUADRAMENTO)
+   ========================================================================== */
+@media (max-width: 768px) {
+  .mathias-modal .project-card-3d {
+    width: 245px !important;
+    max-width: 72vw !important;
+  }
+
+  .mathias-modal .mathias-header {
+    padding: 12px 14px;
+    gap: 8px;
+  }
+
+  .mathias-modal .mathias-brand-title {
+    font-size: 0.95rem;
+  }
+}

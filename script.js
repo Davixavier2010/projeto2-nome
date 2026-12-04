@@ -550,11 +550,11 @@ function initMathiasGallery() {
     const angle = (Math.PI * 2) / Math.max(count, 3);
 
     if (isSmallMobile) {
-      cylinderRadius = Math.round((280 / 2) / Math.tan(angle / 2));
-      cylinderRadius = Math.min(Math.max(cylinderRadius, 290), 340);
+      cylinderRadius = Math.round((275 / 2) / Math.tan(angle / 2));
+      cylinderRadius = Math.min(Math.max(cylinderRadius, 380), 500);
     } else if (isMobile) {
-      cylinderRadius = Math.round((310 / 2) / Math.tan(angle / 2));
-      cylinderRadius = Math.min(Math.max(cylinderRadius, 320), 400);
+      cylinderRadius = Math.round((300 / 2) / Math.tan(angle / 2));
+      cylinderRadius = Math.min(Math.max(cylinderRadius, 400), 540);
     } else {
       cylinderRadius = Math.round((620 / 2) / Math.tan(angle / 2));
       if (cylinderRadius < 650) cylinderRadius = 650;
@@ -663,12 +663,17 @@ function initMathiasGallery() {
       if (diff === 0) {
         card.classList.add('is-active');
         card.style.filter = 'brightness(1) saturate(1)';
+        card.style.opacity = '1';
+        card.style.zIndex = '20';
         card.style.pointerEvents = 'auto';
       } else {
         card.classList.remove('is-active');
+        const isMobileView = window.innerWidth <= 768;
         const brightness = Math.max(0.35, 1 - diff * 0.32);
         card.style.filter = `brightness(${brightness}) saturate(0.85)`;
-        card.style.pointerEvents = 'auto';
+        card.style.opacity = isMobileView ? (diff === 1 ? '0.42' : '0') : '1';
+        card.style.zIndex = String(15 - diff);
+        card.style.pointerEvents = isMobileView && diff > 1 ? 'none' : 'auto';
       }
     });
 
