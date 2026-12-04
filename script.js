@@ -390,6 +390,20 @@ function initMathiasGallery() {
       image: 'assets/images/gallery/site-fotografo.png'
     },
     {
+      id: 'psicologia',
+      name: 'Maria Luiza Faio • Psicologia',
+      category: 'psicologia',
+      categoryName: 'Psicologia & Saúde',
+      niche: 'Psicologia Clínica, Psicanálise & Escuta',
+      plan: 'essencial',
+      planLabel: 'Plano Essencial',
+      price: 'Setup R$ 497 (2x R$ 248,50)',
+      monthly: 'R$ 47/mês',
+      url: 'https://maria-luiza-psicologia.vercel.app/',
+      displayUrl: 'maria-luiza-psicologia.vercel.app',
+      image: 'assets/images/gallery/site-psicologia.jpg'
+    },
+    {
       id: 'padaria',
       name: 'Padaria Prestígio 1986',
       category: 'padaria',
