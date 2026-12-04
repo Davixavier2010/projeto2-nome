@@ -8066,3 +8066,39 @@ body.dark-mode .top-bar {
     padding: 9px;
   }
 }
+
+/* ==========================================================================
+   ABERTURA DE ENTRADA (1.8s) NO NOVO ESTILO EDITORIAL CLARO
+   ========================================================================== */
+.ed-site-splash,
+body.dark-mode .ed-site-splash {
+  background: #F3F1EC !important;
+  color: #0B0D12 !important;
+  border-bottom: 1px solid rgba(11, 13, 18, 0.12);
+}
+
+.ed-site-splash .splash-sphere-halo {
+  background: radial-gradient(circle, rgba(59, 130, 246, 0.28) 0%, rgba(59, 130, 246, 0) 70%);
+}
+
+.ed-site-splash .splash-sphere-shadow {
+  background: radial-gradient(ellipse at center, rgba(11, 13, 18, 0.22) 0%, rgba(11, 13, 18, 0) 72%);
+}
+
+.ed-site-splash .splash-title,
+body.dark-mode .ed-site-splash .splash-title {
+  font-family: var(--font-heading);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: #0B0D12 !important;
+}
+
+.ed-site-splash .splash-subtitle,
+body.dark-mode .ed-site-splash .splash-subtitle {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #3B82F6 !important;
+}
